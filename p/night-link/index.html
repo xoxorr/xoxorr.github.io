@@ -1,0 +1,2436 @@
+
+<!doctype html>
+<html lang="ko" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="AI · AX SW 엔지니어 임기택(HEX_Ki)의 업무 시스템, 개인 프로젝트, AI 자동화 기록. 디지털포렌식 실무 도구 포함">
+      
+      
+      
+        <link rel="canonical" href="https://xoxorr.github.io/p/night-link/">
+      
+      
+        <link rel="prev" href="../flash-lab/">
+      
+      
+        <link rel="next" href="../firewall-defense/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>나이트 링크 (모바일 생존 게임) - HEX_Ki 작업 문서실</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          콘텐츠로 이동
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="상단/헤더">
+    <a href="../.." title="HEX_Ki 작업 문서실" class="md-header__button md-logo" aria-label="HEX_Ki 작업 문서실" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            HEX_Ki 작업 문서실
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              나이트 링크 (모바일 생존 게임)
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="검색">
+        
+        <button type="reset" class="md-search__icon md-icon" title="지우기" aria-label="지우기" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            검색 초기화
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="탭" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  홈
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../%EC%97%B0%ED%91%9C/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  연표
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../%EB%B6%84%EB%A5%98%EB%B3%84/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  분류별
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../%EA%B8%B0%EC%88%A0%EB%B3%84/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  기술별
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../forensic-practice/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  사내 업무
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../yolog/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  개인 프로젝트
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../ai-radar-promo/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  자동화
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../blog-hexki/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  콘텐츠
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../university/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  학습·활동
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="HEX_Ki 작업 문서실" class="md-nav__button md-logo" aria-label="HEX_Ki 작업 문서실" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    HEX_Ki 작업 문서실
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    홈
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%EC%97%B0%ED%91%9C/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    연표
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%EB%B6%84%EB%A5%98%EB%B3%84/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    분류별
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%EA%B8%B0%EC%88%A0%EB%B3%84/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    기술별
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    사내 업무
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    사내 업무
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../forensic-practice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디지털포렌식 실무
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../web-collector/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    온라인 게시글 수집기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../forensic-utils/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    포렌식 보조 도구 모음
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ftop/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    내부업무관리 시스템 FTop
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../messenger-converter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    메신저 대화 변환기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../call-stt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통화 녹음 전사 및 검토 시스템
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../consult-llm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    상담 기록 수집 및 LLM 선별
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../forensic-tools-platform/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    포렌식 도구 배포 플랫폼
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nexa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    분석 도구 NEXA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../team-ai-adoption/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    사내 AI 도구 도입과 교육
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    개인 프로젝트
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    개인 프로젝트
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../yolog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    YOLOG (여행 기록 커뮤니티 웹앱)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../portfolio-web/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    개인 포트폴리오 웹과 GitHub 프로필
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../autobuybit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AutoBuyBit (암호화폐 자동매매, 멀티 에이전트 설계)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sealbook/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SealBook (AI 에이전트용 위변조 방지 블랙박스)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../flash-lab/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    flash-lab (옛 플래시 게임을 블로그에서 다시 돌리는 실험)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    나이트 링크 (모바일 생존 게임)
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    나이트 링크 (모바일 생존 게임)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        한 줄 요약
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        이전
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구현한 기능
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="구현한 기능">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#080-2026-12-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        생존 작전 (0.8.0, 2026-12-14)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2026-12-15-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        링크 작전: 고리를 잇는 판 안 목표 (2026-12-15 ~ 12-17)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2026-12-15-12-17_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        열 구역, 라운드, 이야기 (2026-12-15 ~ 12-17)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        판 밖 성장: 본부 연구, 장비, 전투력
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        손맛, 화면, 소리
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        진단 기록
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#020-070" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        퍼즐 미니게임 (0.2.0 ~ 0.7.0의 유산)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10-2026-12-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.0 설계 문서 (2026-12-15, 대부분 아직 코드에 없음)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        기술
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        지금 활용 방식
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        성과
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        남은 일
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../firewall-defense/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    방화벽 FIREWALL (포렌식 디펜스 게임 프로토타입)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../server-room-survivor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    서버실 서바이벌 (웹, PC 게임)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kakaotalk-backup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    카카오톡 사진 백업 앱 (톡서랍 백업)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    자동화
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    자동화
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ai-radar-promo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI 이슈 레이더와 AI 무료 혜택 감시
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hexki-discord-bot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HEX_Ki 디스코드 봇 (통계, 글쓰기, 영상, 링크드인)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../discord-ai-workspace/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    디스코드 AI 작업 환경 (채널, 봇, 작업 세션, 승인 구조 전체)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mail-calendar-career/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    메일 브리핑, 캘린더, 지원 현황, 지원서 봇
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hexki-daily-shorts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    블로그 글 → 쇼츠 매일 자동 제작 (@HEX_Ki)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../uselesslab-shorts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    쓸데없는 연구소 자동 제작 (B급 애니메이션 쇼츠, 한국어와 영어)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hq-room/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    총괄실 (디스코드에서 Claude Code로 전체 운영을 관리하는 방)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hexpedia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    헥스피디아 (총괄 문서실, 임기택 위키)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    콘텐츠
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    콘텐츠
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../blog-hexki/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    기술 블로그 HEX_Ki (ttktk.tistory.com)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../linkedin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    링크드인 글 (AI 소식 리서치와 팩트체크)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../youtube-channels/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    유튜브 4채널 (HEX_Ki 한국어와 영어, 쓸데없는 연구소 한국어와 영어)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    학습·활동
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    학습·활동
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../university/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    대학교 컴퓨터소프트웨어공학과
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../k-shield/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    KISA K-Shield 주니어 13기 침해사고 분석 대응 과정
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ctf-platform/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CTF 운영 플랫폼 (CTFd 웹 서버 개발과 배포)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../github-forks-practice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GitHub 포크와 연습 저장소
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        한 줄 요약
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        이전
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        구현한 기능
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="구현한 기능">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#080-2026-12-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        생존 작전 (0.8.0, 2026-12-14)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2026-12-15-12-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        링크 작전: 고리를 잇는 판 안 목표 (2026-12-15 ~ 12-17)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2026-12-15-12-17_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        열 구역, 라운드, 이야기 (2026-12-15 ~ 12-17)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        판 밖 성장: 본부 연구, 장비, 전투력
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        손맛, 화면, 소리
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        진단 기록
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#020-070" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        퍼즐 미니게임 (0.2.0 ~ 0.7.0의 유산)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10-2026-12-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.0 설계 문서 (2026-12-15, 대부분 아직 코드에 없음)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        기술
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        지금 활용 방식
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        성과
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        남은 일
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p class="hx-eyebrow">개인 프로젝트 <i>/</i> 개발 중</p>
+
+<h1 id="_1">나이트 링크 (모바일 생존 게임)<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<div class="hx-meta"><span class="hx-period">2026-12 → 진행 중</span></div>
+
+<div class="hx-tags"><span>TypeScript</span><span>React</span><span>Vite</span><span>Tailwind CSS</span><span>Canvas</span><span>SVG</span><span>Web Audio</span><span>Capacitor</span><span>Android</span><span>iOS</span><span>Vitest</span></div>
+
+<h2 id="_2">한 줄 요약<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>작은 정비 로봇 "링커"가 꺼진 중계기를 이어 빛의 고리를 만들며 밤의 도시 열 구역을 되살리는 세로형 무료 모바일 생존 게임. <a href="../server-room-survivor/">서버실 서바이벌</a> 0.9.7의 전투 엔진에서 파생했다.</p>
+<p><img alt="홈 화면" src="../../img/night-link/home.jpg" />
+<em>새 홈 화면(R17). 링커를 가운데 두고 이번 라운드 카드와 큰 출격 버튼 하나</em></p>
+<h2 id="_3">이전<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p>서버실 서바이벌을 휴대폰으로 옮긴 이식본(mobile-port-0.1.0, 2026-12-14)이 먼저 있었다. 같은 날 5×5 턴제 퍼즐 게임 "Night Link"(0.2.0~0.7.0: 3층 경로 퍼즐, 도시 복구 100판, 본부, 무한 심층)로 갈라져 독자 저장소가 되었고, 그날 밤 다시 실시간 생존전을 메인으로 되돌리면서 퍼즐은 미니게임으로 남겼다.</p>
+<h2 id="_4">구현한 기능<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<h3 id="080-2026-12-14">생존 작전 (0.8.0, 2026-12-14)<a class="headerlink" href="#080-2026-12-14" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>무엇을</strong>: 드래그 이동, 자동 공격, 레벨업 강화와 진화 조합. 첫 승리 전 자동 부활 한 번.</li>
+<li><strong>어떻게</strong>: 장비 6종(강화 단계별 전투 기술 레벨 1, 2, 3, 5), 아티팩트 24종과 세트 4종. 보상은 처치 8회마다 1조각, 생존 4초마다 1조각, 보스 25조각, 완주 100조각, 패배해도 받은 몫은 지급, 작전 포기는 0. 전투 중 10초마다 저장.</li>
+</ul>
+<h3 id="2026-12-15-12-17">링크 작전: 고리를 잇는 판 안 목표 (2026-12-15 ~ 12-17)<a class="headerlink" href="#2026-12-15-12-17" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>무엇을</strong>: 대장이 직접 해 보고 "할 이유가 안 보인다"고 한 뒤 넣은 이 게임만의 목표. 중계기 곁에 머물러 켜고, 선을 이어 고리를 만들면 그 안이 밝아지고 고리 안의 적은 느려지며 피해를 받는다.</li>
+<li><strong>어떻게</strong>: 처음에는 점등 30%에 전용 무기가 진화했는데, 보상을 점등 %가 아니라 고리로 감싼 겹 수로 바꿨다(안쪽 겹 = 전용 무기 각성, 둘째 겹 = 카드와 체력, 모든 겹 = 고리 출력 2배). "갉작이"가 전력선을 갉으러 오고(남은 초 표시) 막지 못하면 선이 끊기며, 감싼 겹이 사라지면 3초 뒤 각성이 꺼진다. 판의 60%에서 정전으로 중계기 둘이 꺼진다.</li>
+<li><strong>시행착오</strong>: 플레이 점검(2026-12-16)에서 선이 하나 끊기면 남은 선이 여전히 닫힌 고리여도 점등이 0%가 되는 버그를 찾았고(봇이 15분 판에서 평균 1~3분을 이 상태로 보냄), 남은 선으로 고리를 다시 세도록 고쳤다. 고리 닫는 법을 화면이 알려 주지 않는 문제는 금빛 점선 안내와 "처음 중계기로 돌아가 고리 닫기" 한 줄 목표로 바꿨다.</li>
+</ul>
+<p><img alt="고리 완성" src="../../img/night-link/link-ring.jpg" />
+<em>첫 고리를 닫은 순간(점등 10%). 위에 "30%에 전용 무기 각성" 목표가 보이던 초기판</em></p>
+<h3 id="2026-12-15-12-17_1">열 구역, 라운드, 이야기 (2026-12-15 ~ 12-17)<a class="headerlink" href="#2026-12-15-12-17_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>무엇을</strong>: 구역마다 열 라운드(전체 100라운드), 구역마다 중계기 배치, 특성 하나, 배경, 우두머리 그림, 판 안 통신이 다르다. 우두머리 열 명마다 전용 패턴(검표원은 틈 하나만 둔 개찰구 막대, 프리즘은 세 갈래 광선 등). 5라운드 중간 장면, 1, 3, 7, 10구역 완주 장면.</li>
+<li><strong>어떻게</strong>: 판 길이는 1-1만 5분, 1, 2구역 나머지 8분, 3구역부터 10분(대장 결정). 라운드마다 새 요소가 하나씩 쌓인다(2 갉작이 더 자주, 6 선 하나 더 끊김, 9 정전 두 번, 10 우두머리 본체 등). 권장 전투력은 "피하기만 하는 봇이 3판 중 2판 깨는 값"으로 시뮬레이션해서 다시 쟀다(5-1 1,500, 7-1 2,500, 10-10 7,500).</li>
+<li><strong>이야기</strong>: 도시를 돌보던 인공지능 "새벽"이 내일의 사고를 막으려고 도시를 통째로 멈춰 세웠고, 마지막 정비 로봇 루미가 중계기를 이어 구역에 불을 켜고 동료를 깨운다. 퍼즐판에 있던 60문단의 이야기를 생존전 본편으로 옮겼다(대장 결정: 이야기는 메인 생존전에 녹아 있어야 함).</li>
+</ul>
+<h3 id="_5">판 밖 성장: 본부 연구, 장비, 전투력<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>무엇을</strong>: 본부 시설마다 조각으로 올리는 확정 성장 13종(체력, 회복, 방어, 부활, 피해, 재사용, 범위, 경험치, 흡수, 이동, 드롭, 다시 뽑기, 시작 카드), 장착형 장비 화면, 전투력 표시와 오를 때 알림, 자리를 비운 시간만큼 쌓이는 순찰 보상(최대 8시간).</li>
+<li><strong>어떻게</strong>: 운이 없고, 올리기 전에 다음 효과와 값을 보여 준다. 4, 8구역 완주 뒤 시설 등급을 올리면 상한이 열린다. 구역 첫 완주 보상은 조각 300 × 구역 번호. 판당 조각은 수익화 설계안대로(1구역 약 200, 10구역 700).</li>
+<li><strong>시행착오</strong>: 플레이 점검에서 "판 밖 성장이 거의 필요 없다"(전투력 0인 루미가 고리만 지켜 10-1 완주)는 문제가 나와, 구역이 깊을수록 적이 가파르게 세지게 하고 연구 한 단계 효과를 두 배로 올렸다.</li>
+</ul>
+<p><img alt="장비 화면" src="../../img/night-link/gear.jpg" />
+<em>장비 화면(R30). 가운데 링커, 전용 무기, 지원 무기, 아티팩트, 세트 칸과 전투력</em></p>
+<h3 id="_6">손맛, 화면, 소리<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<ul>
+<li>전투는 초당 60번 계산하고 고주사율 기기에서는 사이를 섞어 그린다(목표 120Hz 기기 120프레임). 세로 고정, 가로 540 × 세로 900 범위가 항상 보이게 배율 조정. 안드로이드 진동, 살아 움직이는 홈 그림(별똥별, 창문, 네온, 두리번거리는 링커, 동작 줄이기면 멈춤).</li>
+<li>메뉴 배경음 세 곡을 직접 작곡해 코드에 적고 그 자리에서 합성한다(「루멘의 밤」 D단조 100BPM, 「작업등」 F 리디안 80BPM, 「구역 브리핑」 E단조 92BPM, 약 -28dB로 맞춤). 음원 파일 없음.</li>
+<li>링커 밸런스는 봇으로 잰다: 픽셀이 루미보다 약해(3, 5, 7구역 18판 중 9판 대 14판) 방화벽 오라 피해와 가시 방벽을 올려 14판으로 맞췄다.</li>
+</ul>
+<h3 id="_7">진단 기록<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
+<ul>
+<li>판 결과(구역, 라운드, 링커, 전투력, 쓰러진 원인, 최저 체력), 프레임 수치, 처리 안 된 오류, 뽑기와 강화 기록을 기기에 240줄까지 남기고, "진단 기록 복사"로 개발자에게 보낸다. 밖으로 저절로 나가지 않는다. 서버가 생기면 한 곳에서 보내도록 모아 두었다.</li>
+</ul>
+<h3 id="020-070">퍼즐 미니게임 (0.2.0 ~ 0.7.0의 유산)<a class="headerlink" href="#020-070" title="Permanent link">&para;</a></h3>
+<ul>
+<li>5×5 잠입 작전(한 걸음 전력 1, 폴더 두 개 회수 후 출구), 도시 복구 100판(별 300개, 해답 검증), 무한 심층, 오늘의 회로. 500개 시드의 세 층을 시험으로 검사한다.</li>
+</ul>
+<h3 id="10-2026-12-15">1.0 설계 문서 (2026-12-15, 대부분 아직 코드에 없음)<a class="headerlink" href="#10-2026-12-15" title="Permanent link">&para;</a></h3>
+<ul>
+<li>게임 설계서 v1: 링커 8명(출시 6명), 공용 무기 6~8종, 증강, 아티팩트 30종(일반 8, 희귀 8, 영웅 8, 전설 6) 7칸, 난이도 네 단계, 표준 리그와 자유 리그 랭킹(서버가 시드와 입력 기록을 다시 돌려 검증). 참고 대상은 모바일 생존 게임과 PvE 생존 모드의 구조만, 이름과 그림과 수치는 전부 새로.</li>
+<li>수익화 설계안 v2: 1단계는 게임 안에서 번 별빛으로만 뽑기, 매출은 보상형 광고, 서포터 팩, 패스, 꾸미기. 2단계는 서버 원장, 계정, 서버 추첨, 확률 고지, 환불 회수를 갖춘 뒤 유료 별빛. 무과금 하루 5판이면 약 31일에 10구역 일반 완주, 광고를 다 보면 21일, 패스까지 사면 18일(돈은 시간만 줄임). 백엔드는 Firebase 추천.</li>
+<li>뽑기 규칙 v2(확률표, 보장, 서버 추첨), 구현 로드맵(세션 단위 순서와 완료 기준), 이야기 설계, 품질 격차 점검.</li>
+</ul>
+<h2 id="_8">기술<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<ul>
+<li>TypeScript, React, Vite, Tailwind CSS, Canvas, SVG(직접 그림), Web Audio(합성음)</li>
+<li>Capacitor(Android: JDK 21, SDK 36 / iOS 15 이상), 단일 파일 포터블 빌드(<code>npm run portable</code>)</li>
+<li>시험: Vitest(테스트 약 361개, 원작 회귀 시험과 원장 시험 포함), PR마다 타입 검사, 시험, 원장 시험, 웹 빌드 자동 실행. GitHub Actions에서 안드로이드 디버그 APK와 iOS 시뮬레이터 앱을 골라 빌드(서명, 배포 없음)</li>
+<li>봇 시뮬레이션으로 난이도와 링커 균형 측정, Playwright 스모크(100판 완주 검증)</li>
+</ul>
+<h2 id="_9">지금 활용 방식<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h2>
+<p>디스코드 <code>🌃-나이트링크</code> 비공개 방에서 개발 대화를 하고, 작업 세션이 이 저장소에서 돈다. 작업은 R번호(R16~R35)로 묶어 진행하고, 화면 변경은 전후 캡처를 점검판 폴더에 모아 비교한다. 스토어 출시 전이라 사용자는 없다.</p>
+<h2 id="_10">성과<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
+<ul>
+<li>2026-12-14 ~ 12-20 커밋 72개, PR 3개 병합(수익화 설계, 1.0 설계, 화면 주사율 그리기)</li>
+<li>버전 0.1.0(모바일 이식) → 0.8.0(생존 작전)을 하루(2026-12-14)에, 이후 0.8.0 위에 R16~R35 변경을 쌓음(아직 버전 안 올림)</li>
+</ul>
+<h2 id="_11">남은 일<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h2>
+<ul>
+<li>가제와 앱 ID 확정, 스토어 출시</li>
+<li>뽑기 규칙 v2(아티팩트 30종) 반영, 지금 빌드는 0.6.0의 옛 규칙(미보유 균등 추첨, 5회와 3회마다 무료 선택)으로 돈다</li>
+<li>링커 8명, 증강, 랭킹, 서버(계정, 클라우드 저장, 원장) 등 1.0 설계 반영</li>
+<li>120Hz 실기기 확인, 유료 뽑기를 열기 전 법률 검토</li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  맨위로
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      <span class="hx-foot"><span class="hx-foot__name">임기택 <b>HEX_Ki</b></span> <span class="hx-foot__role">AI · AX SW 엔지니어 · 디지털포렌식 실무</span> <span class="hx-foot__links"><a href="https://github.com/xoxorr">GitHub</a><a href="https://ttktk.tistory.com">블로그</a><a href="https://www.linkedin.com/in/xoxor/">LinkedIn</a></span></span>
+    </div>
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://github.com/xoxorr" target="_blank" rel="noopener" title="GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://ttktk.tistory.com" target="_blank" rel="noopener" title="블로그" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 5v14H5V5zm2-2H3v18h18zm-4 14H7v-1h10zm0-2H7v-1h10zm0-3H7V7h10z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://www.linkedin.com/in/xoxor/" target="_blank" rel="noopener" title="LinkedIn" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tabs", "navigation.top", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/extra.js"></script>
+      
+    
+  </body>
+</html>
